@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ذكاء المستقبل - عبدالله وليد</title>
+  <style>
+    :root{
+      --bg:#071026;
+      --card:#0b1522;
+      --accent1:#6b46ff;
+      --accent2:#4f46e5;
+      --btn-grad: linear-gradient(90deg,var(--accent1),var(--accent2));
+      --muted:#9aa6b2;
+      --text:#e6eef8;
+      --card-soft: rgba(255,255,255,0.02);
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Noto Naskh Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+      background: radial-gradient(ellipse at 30% 10%, rgba(79,70,229,0.12), transparent 20%), var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{max-width:980px;margin:18px auto;padding:16px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:54px;height:54px;border-radius:10px;background:var(--btn-grad);display:grid;place-items:center;font-weight:800;color:white;font-size:20px}
+    h1{margin:0;font-size:20px}
+    .sub{color:var(--muted);font-size:13px}
+    .lang-switch{position:relative}
+    .lang-btn{background:transparent;border:none;padding:8px 12px;border-radius:10px;color:var(--text);font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .lang-pill{background:#0f1724;border-radius:12px;padding:6px 10px;display:inline-block;color:var(--text);font-weight:700;border:1px solid rgba(255,255,255,0.03)}
+    .hero{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;margin-top:14px;border:1px solid rgba(255,255,255,0.03)}
+    .hero h2{margin:0;font-size:18px;color:var(--accent2)}
+    .actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    .btn{background:var(--btn-grad);border:none;color:white;padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(79,70,229,0.12)}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);font-weight:600}
+    .reviews{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+    .review{background:var(--card);padding:12px;border-radius:10px;display:flex;gap:10px;align-items:center;border:1px solid rgba(255,255,255,0.02);min-width:220px}
+    .review img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0}
+    .section-title{font-size:16px;margin:8px 0 10px 0;color:var(--text)}
+    /* tools grid */
+    .tools{margin-top:16px;display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:700px){ .tools{grid-template-columns:repeat(2,1fr)} }
+    .card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);display:flex;flex-direction:column;gap:8px;min-height:120px}
+    .card h3{margin:0;font-size:16px;color:var(--text)}
+    .card p{margin:0;color:var(--muted);font-size:13px}
+    .card .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+    .visit{background:linear-gradient(90deg,#7c3aed,#4f46e5);border:none;padding:8px 12px;border-radius:10px;color:white;font-weight:700;cursor:pointer;text-decoration:none}
+    .more-wrap{text-align:center;margin-top:12px}
+    .show-more{background:transparent;border:1px dashed rgba(255,255,255,0.06);padding:10px 14px;border-radius:12px;color:var(--text);cursor:pointer}
+    footer{margin:28px 0 60px 0;text-align:center;color:var(--muted);font-size:13px}
+    /* small label */
+    .small{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">ذ</div>
+        <div>
+          <h1 id="site-title">ذكاء المستقبل</h1>
+          <div class="sub" id="site-sub">— اربح بخبرتك في الذكاء الاصطناعي · عبدالله وليد</div>
+        </div>
+      </div>
+      <div class="lang-switch">
+        <button id="langBtn" class="lang-pill" onclick="toggleLang()">English</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h2 id="hero-title">🚀 ذكاء المستقبل</h2>
+      <p id="hero-desc">هل تعلم أن مشكلتك يمكن أن تتحول إلى فرصة؟ أدوات الذكاء الاصطناعي لم تعد فقط للمحترفين — بل أصبحت وسيلة لكل شخص يريد أن يغيّر حياته.</p>
+      <div class="actions">
+        <a class="btn" id="btn-tools" href="#tools">عرض الأدوات</a>
+        <a class="btn secondary" id="btn-contact" href="#contact">تواصل معي</a>
+      </div>
+
+      <div class="reviews" aria-hidden="false">
+        <div class="review"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="A"><div><strong>أحمد علي</strong><div class="small">⭐️⭐️⭐️⭐️⭐️ · "الأدوات اختصرت وقتي بشكل خرافي!"</div></div></div>
+        <div class="review"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="B"><div><strong>سارة محمد</strong><div class="small">⭐️⭐️⭐️⭐️⭐️ · "تصميم جميل وتجربة سلسة."</div></div></div>
+        <div class="review"><img src="https://randomuser.me/api/portraits/men/76.jpg" alt="C"><div><strong>خالد يوسف</strong><div class="small">⭐️⭐️⭐️⭐️⭐️ · "أنصح به للجميع!"</div></div></div>
+      </div>
+    </section>
+
+    <main id="tools">
+      <h3 class="section-title" id="tools-title">🛠️ أدوات الذكاء الاصطناعي</h3>
+      <div class="tools" id="tools-grid">
+        <!-- Tools will be injected by JS -->
+      </div>
+
+      <div class="more-wrap">
+        <button id="moreBtn" class="show-more" onclick="showMore()">عرض المزيد</button>
+      </div>
+    </main>
+
+    <section id="contact" style="margin-top:18px">
+      <h3 class="section-title" id="contact-title">تواصل معي</h3>
+      <div class="card" style="flex-direction:row;align-items:center;gap:12px">
+        <div style="flex:1">
+          <strong id="contact-name">عبدالله وليد</strong>
+          <div class="small" id="contact-email">البريد الإلكتروني: <a href="mailto:ppppirir58@gmail.com">ppppirir58@gmail.com</a></div>
+          <div class="small" style="margin-top:6px" id="contact-note">ضع روابطك الاجتماعية هنا لاحقًا.</div>
+        </div>
+        <div style="min-width:120px;text-align:right"><a class="visit" href="mailto:ppppirir58@gmail.com" id="contact-btn">راسلني</a></div>
+      </div>
+    </section>
+
+    <footer>نسخة محفوظة — إعداد وتصميم: <strong>عبدالله وليد</strong></footer>
+  </div>
+
+  <script>
+    // Tool data: 30 tools with Arabic and English names + descriptions + link
+    const tools = [
+      {id:1, name_ar:"ChatGPT", name_en:"ChatGPT", desc_ar:"مساعد ذكي لإنشاء نصوص، مقالات، وأفكار مبتكرة بسرعة.", desc_en:"Smart assistant for writing, brainstorming, and content generation quickly.", link:"https://chat.openai.com"},
+      {id:2, name_ar:"DALL·E", name_en:"DALL·E", desc_ar:"توليد صور وفنون رقمية من النصوص بسهولة.", desc_en:"Generate images and digital art from text prompts easily.", link:"https://labs.openai.com/"},
+      {id:3, name_ar:"Canva AI", name_en:"Canva AI", desc_ar:"تصميم صور وشعارات ومحتوى بصري باستخدام الذكاء الاصطناعي.", desc_en:"Design visuals, logos, and creative assets using AI.", link:"https://www.canva.com"},
+      {id:4, name_ar:"Notion AI", name_en:"Notion AI", desc_ar:"تنظيم الأفكار وكتابة المحتوى وإدارة المشاريع بمساعدة الذكاء.", desc_en:"Organize ideas, write content, and manage projects with AI help.", link:"https://www.notion.so/"},
+      {id:5, name_ar:"Runway", name_en:"Runway", desc_ar:"أدوات تحرير فيديو مدعومة بالذكاء الاصطناعي وتأثيرات متقدمة.", desc_en:"AI-powered video editing tools and advanced effects.", link:"https://runwayml.com/"},
+      {id:6, name_ar:"Synthesia", name_en:"Synthesia", desc_ar:"إنشاء فيديوهات مع ممثلين افتراضيين ونص إلى كلام.", desc_en:"Create videos with virtual presenters and text-to-speech.", link:"https://www.synthesia.io/"},
+      {id:7, name_ar:"Gemini", name_en:"Gemini", desc_ar:"نموذج ذكاء اصطناعي قوي للمحادثة والإبداع.", desc_en:"A powerful AI model for conversation and creativity.", link:"https://ai.google/"},
+      {id:8, name_ar:"Stable Diffusion", name_en:"Stable Diffusion", desc_ar:"توليد صور عالية الجودة من وصف نصي.", desc_en:"Generate high-quality images from text prompts.", link:"https://stability.ai/"},
+      {id:9, name_ar:"Whisper", name_en:"Whisper", desc_ar:"تحويل الكلام إلى نص بدقة عالية.", desc_en:"High-quality speech-to-text transcription.", link:"https://openai.com/research/whisper"},
+      {id:10, name_ar:"Jasper", name_en:"Jasper", desc_ar:"كتابة إعلانات ومحتوى تسويقي بسرعة.", desc_en:"Write ads and marketing content quickly.", link:"https://www.jasper.ai/"},
+      {id:11, name_ar:"Copy.ai", name_en:"Copy.ai", desc_ar:"أداة لإنشاء نصوص تسويقية وعناوين جذابة.", desc_en:"Tool for marketing copy and catchy headlines.", link:"https://www.copy.ai/"},
+      {id:12, name_ar:"Lumen5", name_en:"Lumen5", desc_ar:"تحويل المقالات إلى فيديوهات قصيرة بسهولة.", desc_en:"Turn articles into short videos easily.", link:"https://lumen5.com/"},
+      {id:13, name_ar:"Designs.ai", name_en:"Designs.ai", desc_ar:"أداة تصميم سريعة للعلامات والشعارات.", desc_en:"Fast design tool for logos and branding.", link:"https://designs.ai/"},
+      {id:14, name_ar:"Replit Ghostwriter", name_en:"Replit Ghostwriter", desc_ar:"مساعد برمجي ذكاء اصطناعي لمساعدة المطورين.", desc_en:"AI coding assistant to help developers.", link:"https://replit.com/"},
+      {id:15, name_ar:"Murfe.ai", name_en:"Murf.ai", desc_ar:"تحويل النص إلى صوت طبيعي للبودكاست والفيديو.", desc_en:"Convert text to natural-sounding voice for podcasts/videos.", link:"https://murf.ai/"},
+      {id:16, name_ar:"Otter.ai", name_en:"Otter.ai", desc_ar:"تلخيص الاجتماعات وتحويل الصوت إلى نص.", desc_en:"Meeting transcription and summarization.", link:"https://otter.ai/"},
+      {id:17, name_ar:"Beautiful.ai", name_en:"Beautiful.ai", desc_ar:"إنشاء عروض تقديمية بتصاميم ذكية وسهلة.", desc_en:"Create smart, beautiful presentations easily.", link:"https://www.beautiful.ai/"},
+      {id:18, name_ar:"Claude", name_en:"Claude", desc_ar:"مساعد كتابي ومحاور متقدم.", desc_en:"Advanced writing and conversational assistant.", link:"https://www.anthropic.com/"},
+      {id:19, name_ar:"Hugging Face", name_en:"Hugging Face", desc_ar:"مكتبة ونماذج مفتوحة للذكاء الاصطناعي.", desc_en:"Open library and models for AI development.", link:"https://huggingface.co/"},
+      {id:20, name_ar:"Pictory", name_en:"Pictory", desc_ar:"تحويل النص إلى فيديوهات قصيرة تلقائيًا.", desc_en:"Auto-create short videos from text.", link:"https://pictory.ai/"},
+      {id:21, name_ar:"Synthesys", name_en:"Synthesys", desc_ar:"نماذج صوتية وصور متقدمة للمنتجات.", desc_en:"Advanced voice and image solutions for products.", link:"https://synthesys.io/"},
+      {id:22, name_ar:"Playground AI", name_en:"Playground AI", desc_ar:"بيئة لتجربة أفكار توليد الصور بسرعة.", desc_en:"Environment to quickly prototype image generation ideas.", link:"https://playgroundai.com/"},
+      {id:23, name_ar:"CopySmith", name_en:"CopySmith", desc_ar:"أداة توليد محتوى تسويقي للمواقع.", desc_en:"Marketing content generator for websites.", link:"https://copysmith.ai/"},
+      {id:24, name_ar:"Voiceflow", name_en:"Voiceflow", desc_ar:"تصميم محادثات صوتية وروبوتات محادثة.", desc_en:"Design voice apps and conversational bots.", link:"https://www.voiceflow.com/"},
+      {id:25, name_ar:"Runway Gen-2", name_en:"Runway Gen-2", desc_ar:"جيل جديد من أدوات الفيديو بالذكاء الاصطناعي.", desc_en:"Next-gen AI-powered video creation tools.", link:"https://runwayml.com/"},
+      {id:26, name_ar:"Rephrase.ai", name_en:"Rephrase.ai", desc_ar:"استبدال الوجه/الممثل في الفيديوهات باستخدام AI.", desc_en:"Replace presenter in videos using AI-generated faces.", link:"https://www.rephrase.ai/"},
+      {id:27, name_ar:"Fireflies.ai", name_en:"Fireflies.ai", desc_ar:"مساعد تدوين وملاحظات للاجتماعات.", desc_en:"Meeting note-taking assistant.", link:"https://fireflies.ai/"},
+      {id:28, name_ar:"Scribe", name_en:"Scribe", desc_ar:"إنشاء شروحات مرئية خطوة بخطوة تلقائيًا.", desc_en:"Create step-by-step visual guides automatically.", link:"https://scribehow.com/"},
+      {id:29, name_ar:"Speechify", name_en:"Speechify", desc_ar:"تحويل النصوص إلى صوت سريع وطبيعي.", desc_en:"Fast, natural text-to-speech service.", link:"https://speechify.com/"},
+      {id:30, name_ar:"SheetAI", name_en:"SheetAI", desc_ar:"أتمتة المهام داخل جداول البيانات باستخدام AI.", desc_en:"Automate spreadsheet tasks with AI.", link:"https://sheetai.com/"}
+    ];
+
+    // initial state
+    let isArabic = true;
+    let showing = 12; // show first 12
+
+    function createCard(t){
+      // container
+      const div = document.createElement('div');
+      div.className = 'card';
+      // title
+      const h3 = document.createElement('h3');
+      h3.innerText = isArabic ? t.name_ar : t.name_en;
+      // description
+      const p = document.createElement('p');
+      p.innerText = isArabic ? t.desc_ar : t.desc_en;
+      // meta row
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      const rating = document.createElement('div');
+      rating.className = 'small';
+      rating.innerText = '⭐️⭐️⭐️⭐️⭐️';
+      const link = document.createElement('a');
+      link.className = 'visit';
+      link.href = t.link;
+      link.target = '_blank';
+      link.innerText = isArabic ? 'زيارة الأداة' : 'Visit Tool';
+      meta.appendChild(rating);
+      meta.appendChild(link);
+      div.appendChild(h3);
+      div.appendChild(p);
+      div.appendChild(meta);
+      return div;
+    }
+
+    function renderTools(){
+      const grid = document.getElementById('tools-grid');
+      grid.innerHTML = '';
+      for(let i=0;i<showing && i<tools.length;i++){
+        grid.appendChild(createCard(tools[i]));
+      }
+      // if showing >= total, change button text
+      const moreBtn = document.getElementById('moreBtn');
+      if(showing >= tools.length){
+        moreBtn.style.display = 'none';
+      } else {
+        moreBtn.style.display = 'inline-block';
+        moreBtn.innerText = isArabic ? 'عرض المزيد' : 'Show more';
+      }
+    }
+
+    function showMore(){
+      showing = showing + 6; // add 6 more each click until 30
+      if(showing > tools.length) showing = tools.length;
+      renderTools();
+      // smooth scroll to newly revealed section on mobile
+      setTimeout(()=>{
+        const el = document.getElementById('tools-grid').lastElementChild;
+        if(el) el.scrollIntoView({behavior:'smooth', block:'center'});
+      },150);
+    }
+
+    function toggleLang(){
+      isArabic = !isArabic;
+      // direction & lang attributes
+      document.documentElement.lang = isArabic ? 'ar' : 'en';
+      document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+      // toggle text content
+      document.getElementById('site-title').innerText = isArabic ? 'ذكاء المستقبل' : 'Future Intelligence';
+      document.getElementById('site-sub').innerText = isArabic ? '— اربح بخبرتك في الذكاء الاصطناعي · عبدالله وليد' : '— Win with your AI expertise · Abdullah Waleed';
+      document.getElementById('hero-title').innerText = isArabic ? '🚀 ذكاء المستقبل' : '🚀 Future Intelligence';
+      document.getElementById('hero-desc').innerText = isArabic ? 'هل تعلم أن مشكلتك يمكن أن تتحول إلى فرصة؟ أدوات الذكاء الاصطناعي لم تعد فقط للمحترفين — بل أصبحت وسيلة لكل شخص يريد أن يغيّر حياته.' : 'Did you know your problem can turn into an opportunity? AI tools are no longer just for experts — they are for anyone ready to change their life.';
+      document.getElementById('btn-tools').innerText = isArabic ? 'عرض الأدوات' : 'View Tools';
+      document.getElementById('btn-contact').innerText = isArabic ? 'تواصل معي' : 'Contact';
+      document.getElementById('tools-title').innerText = isArabic ? '🛠️ أدوات الذكاء الاصطناعي' : '🛠️ AI Tools';
+      document.getElementById('contact-title').innerText = isArabic ? 'تواصل معي' : 'Contact';
+      document.getElementById('contact-name').innerText = isArabic ? 'عبدالله وليد' : 'Abdullah Waleed';
+      document.getElementById('contact-email').innerHTML = (isArabic ? 'البريد الإلكتروني: ' : 'Email: ') + '<a href="mailto:ppppirir58@gmail.com">ppppirir58@gmail.com</a>';
+      document.getElementById('contact-btn').innerText = isArabic ? 'راسلني' : 'Email me';
+      // toggle lang pill text
+      document.getElementById('langBtn').innerText = isArabic ? 'English' : 'العربية';
+      renderTools();
+    }
+
+    // initial render
+    renderTools();
+  </script>
+</body>
+</html>
